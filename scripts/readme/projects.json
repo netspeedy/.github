@@ -55,6 +55,17 @@
       "tap": "netspeedy/homebrew-tap"
     },
     {
+      "name": "dry-dock",
+      "repo": "netspeedy/dry-dock",
+      "kicker": "DOCKER PRUNING",
+      "accent": "#18A8FF",
+      "lang": ["Bash", "gnubash", "#5cbf2e"],
+      "body": "Keeps Docker from filling the disk on macOS build machines, pruning on a schedule that survives sleep.",
+      "facts": [["BUILT IN", "Bash, with launchd"], ["SHIPS AS", "Homebrew tap"]],
+      "install": ["brew install netspeedy/tap/dry-dock"],
+      "tap": "netspeedy/homebrew-tap"
+    },
+    {
       "name": "odysseusai",
       "repo": "netspeedy/odysseusai",
       "kicker": "CONTAINER IMAGES",
