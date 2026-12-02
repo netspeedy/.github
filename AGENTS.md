@@ -56,8 +56,8 @@ Selected Public Work, the tool tiles in the signals graphic and both tool counts
    - `lang`: `[label, simple-icons slug, colour]`, for example `["Go", "go", "#00add8"]`.
    - `body`: what it does, in no more than two lines on the card. The build stops if it's longer.
    - `facts`: two `[label, value]` pairs, usually `BUILT IN` and `SHIPS AS`.
-   - `install`: the two commands the repository's own README documents, for example `brew tap netspeedy/s3ctl` then `brew install s3ctl`. Never `brew install netspeedy/s3ctl/s3ctl`.
-   - `tap` (optional): `netspeedy/homebrew-<name>`, which adds a badge under the grid.
+   - `install`: the one or two commands the repository's own README documents, for example `brew install netspeedy/tap/s3ctl` for a tool in the shared tap.
+   - `tap` (optional): `netspeedy/homebrew-tap` for a tool installed from the shared tap. The grid shows its badge once, however many tools set it.
 2. If `lang` uses a logo that isn't in `icons.json`, add its path from simple-icons with the same version as the others.
 3. Run `make readme-graphics`. It writes `project-<name>.svg`, rewrites the grid in `profile/README.md`, and updates the signals graphic and the figures band.
 4. Run `make check`, look at the rendered profile, and commit the data file, the README and the changed graphics together.

@@ -41,21 +41,18 @@ Operator-facing tools built and maintained under Netspeedy, each solving one pro
 <!-- projects:start -->
 <p align="center">
   <a href="https://github.com/netspeedy/blackhole-threats"><img src="./assets/project-blackhole-threats.svg" width="49%" alt="blackhole-threats: Network defence automation. Turns threat feeds into BGP blackhole routes through GoBGP, and keeps a feed&#x27;s last good routes when it fails. built in Go, with GoBGP; ships as Signed APT repository and a GHCR image. Install: sudo apt install blackhole-threats, then sudo systemctl enable --now blackhole-threats." /></a>
-  <a href="https://github.com/netspeedy/s3ctl"><img src="./assets/project-s3ctl.svg" width="49%" alt="s3ctl: S3 provisioning. Provisions S3 buckets, each with its own IAM user and key scoped to that bucket alone, and plans every change first. built in Go; ships as Homebrew tap, signed APT repository and GHCR. Install: brew tap netspeedy/s3ctl, then brew install s3ctl." /></a>
-  <a href="https://github.com/netspeedy/s3mirror"><img src="./assets/project-s3mirror.svg" width="49%" alt="s3mirror: Bucket mirroring. Mirrors every bucket between S3-compatible endpoints, copying only new or changed objects, in parallel. built in Python, with boto3; ships as Homebrew tap and a GHCR image. Install: brew tap netspeedy/s3mirror, then brew install s3mirror." /></a>
-  <a href="https://github.com/netspeedy/zquota"><img src="./assets/project-zquota.svg" width="49%" alt="zquota: Quota monitoring. Shows Z.ai quota use and exactly when each window resets, with exit codes cron can act on. built in Python, standard library only; ships as Homebrew tap, signed APT repository and pip. Install: brew tap netspeedy/zquota, then brew install zquota." /></a>
-  <a href="https://github.com/netspeedy/joflux"><img src="./assets/project-joflux.svg" width="49%" alt="joflux: Repository migration. Moves a whole GitHub organisation into Forgejo or Codeberg in five stages, and never deletes the originals. built in Python, standard library only; ships as Homebrew tap. Install: brew tap netspeedy/joflux, then brew install joflux." /></a>
+  <a href="https://github.com/netspeedy/s3ctl"><img src="./assets/project-s3ctl.svg" width="49%" alt="s3ctl: S3 provisioning. Provisions S3 buckets, each with its own IAM user and key scoped to that bucket alone, and plans every change first. built in Go; ships as Homebrew tap, signed APT repository and GHCR. Install: brew install netspeedy/tap/s3ctl." /></a>
+  <a href="https://github.com/netspeedy/s3mirror"><img src="./assets/project-s3mirror.svg" width="49%" alt="s3mirror: Bucket mirroring. Mirrors every bucket between S3-compatible endpoints, copying only new or changed objects, in parallel. built in Python, with boto3; ships as Homebrew tap and a GHCR image. Install: brew install netspeedy/tap/s3mirror." /></a>
+  <a href="https://github.com/netspeedy/zquota"><img src="./assets/project-zquota.svg" width="49%" alt="zquota: Quota monitoring. Shows Z.ai quota use and exactly when each window resets, with exit codes cron can act on. built in Python, standard library only; ships as Homebrew tap, signed APT repository and pip. Install: brew install netspeedy/tap/zquota." /></a>
+  <a href="https://github.com/netspeedy/joflux"><img src="./assets/project-joflux.svg" width="49%" alt="joflux: Repository migration. Moves a whole GitHub organisation into Forgejo or Codeberg in five stages, and never deletes the originals. built in Python, standard library only; ships as Homebrew tap. Install: brew install netspeedy/tap/joflux." /></a>
   <a href="https://github.com/netspeedy/odysseusai"><img src="./assets/project-odysseusai.svg" width="49%" alt="odysseusai: Container images. Independent images of the Odysseus AI workspace, built from upstream and booted with the full stack before they&#x27;re tagged. built from Upstream Odysseus, rebuilt nightly; ships as GHCR images and Compose files. Install: git clone https://github.com/netspeedy/odysseusai.git, then cd odysseusai &amp;&amp; cp .env.example .env &amp;&amp; docker compose up -d." /></a>
 </p>
 
 <div align="center">
 
-Each card opens its repository. Homebrew taps for the tools above:
+Each card opens its repository. The Homebrew tap for the tools above:
 
-[![homebrew-s3ctl](https://img.shields.io/badge/homebrew--s3ctl-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)](https://github.com/netspeedy/homebrew-s3ctl)
-[![homebrew-s3mirror](https://img.shields.io/badge/homebrew--s3mirror-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)](https://github.com/netspeedy/homebrew-s3mirror)
-[![homebrew-zquota](https://img.shields.io/badge/homebrew--zquota-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)](https://github.com/netspeedy/homebrew-zquota)
-[![homebrew-joflux](https://img.shields.io/badge/homebrew--joflux-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)](https://github.com/netspeedy/homebrew-joflux)
+[![homebrew-tap](https://img.shields.io/badge/homebrew--tap-FBB040?style=for-the-badge&logo=homebrew&logoColor=black)](https://github.com/netspeedy/homebrew-tap)
 
 </div>
 <!-- projects:end -->

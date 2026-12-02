@@ -1043,9 +1043,11 @@ def build_project(project: dict) -> str:
         f'  <rect x="{num(left)}" y="{num(sy)}" width="{num(inner)}" height="60" rx="10" '
         f'fill="{TERM_BODY}" stroke="{TERM_EDGE}" />'
     )
+    # One or two commands, centred in the box.
+    first = sy + 45 - 10 * len(project["install"])
     for k, command in enumerate(project["install"]):
         els.append(
-            f'  <text class="mono" x="{num(left + 14)}" y="{num(sy + 25 + 20 * k)}" '
+            f'  <text class="mono" x="{num(left + 14)}" y="{num(first + 20 * k)}" '
             f'font-size="12.5" xml:space="preserve"><tspan fill="{CYAN}">$</tspan>'
             f'<tspan fill="{INK}"> {esc(command)}</tspan></text>'
         )
@@ -1730,7 +1732,7 @@ def readme_block() -> str:
             f'alt="{html.escape(alt, quote=True)}" /></a>'
         )
     lines = [START, '<p align="center">', *cards, "</p>"]
-    taps = [project["tap"] for project in projects() if project.get("tap")]
+    taps = list(dict.fromkeys(project["tap"] for project in projects() if project.get("tap")))
     if taps:
         badges = []
         for tap in taps:
@@ -1740,7 +1742,7 @@ def readme_block() -> str:
                 f"?style=for-the-badge&logo=homebrew&logoColor=black)](https://github.com/{tap})"
             )
         lines += ["", '<div align="center">', "",
-                  "Each card opens its repository. Homebrew taps for the tools above:", "",
+                  "Each card opens its repository. The Homebrew tap for the tools above:", "",
                   *badges, "", "</div>"]
     return "\n".join([*lines, END])
 
