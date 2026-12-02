@@ -18,8 +18,8 @@
       "lang": ["Go", "go", "#00add8"],
       "body": "Provisions S3 buckets, each with its own IAM user and key scoped to that bucket alone, and plans every change first.",
       "facts": [["BUILT IN", "Go"], ["SHIPS AS", "Homebrew tap, signed APT repository and GHCR"]],
-      "install": ["brew tap netspeedy/s3ctl", "brew install s3ctl"],
-      "tap": "netspeedy/homebrew-s3ctl"
+      "install": ["brew install netspeedy/tap/s3ctl"],
+      "tap": "netspeedy/homebrew-tap"
     },
     {
       "name": "s3mirror",
@@ -29,8 +29,8 @@
       "lang": ["Python", "python", "#5a9bd8"],
       "body": "Mirrors every bucket between S3-compatible endpoints, copying only new or changed objects, in parallel.",
       "facts": [["BUILT IN", "Python, with boto3"], ["SHIPS AS", "Homebrew tap and a GHCR image"]],
-      "install": ["brew tap netspeedy/s3mirror", "brew install s3mirror"],
-      "tap": "netspeedy/homebrew-s3mirror"
+      "install": ["brew install netspeedy/tap/s3mirror"],
+      "tap": "netspeedy/homebrew-tap"
     },
     {
       "name": "zquota",
@@ -40,8 +40,8 @@
       "lang": ["Python", "python", "#5a9bd8"],
       "body": "Shows Z.ai quota use and exactly when each window resets, with exit codes cron can act on.",
       "facts": [["BUILT IN", "Python, standard library only"], ["SHIPS AS", "Homebrew tap, signed APT repository and pip"]],
-      "install": ["brew tap netspeedy/zquota", "brew install zquota"],
-      "tap": "netspeedy/homebrew-zquota"
+      "install": ["brew install netspeedy/tap/zquota"],
+      "tap": "netspeedy/homebrew-tap"
     },
     {
       "name": "joflux",
@@ -51,8 +51,8 @@
       "lang": ["Python", "python", "#5a9bd8"],
       "body": "Moves a whole GitHub organisation into Forgejo or Codeberg in five stages, and never deletes the originals.",
       "facts": [["BUILT IN", "Python, standard library only"], ["SHIPS AS", "Homebrew tap"]],
-      "install": ["brew tap netspeedy/joflux", "brew install joflux"],
-      "tap": "netspeedy/homebrew-joflux"
+      "install": ["brew install netspeedy/tap/joflux"],
+      "tap": "netspeedy/homebrew-tap"
     },
     {
       "name": "odysseusai",
