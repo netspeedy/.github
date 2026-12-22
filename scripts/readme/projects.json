@@ -33,17 +33,6 @@
       "tap": "netspeedy/homebrew-tap"
     },
     {
-      "name": "zquota",
-      "repo": "netspeedy/zquota",
-      "kicker": "QUOTA MONITORING",
-      "accent": "#2BD4BD",
-      "lang": ["Python", "python", "#5a9bd8"],
-      "body": "Shows Z.ai quota use and exactly when each window resets, with exit codes cron can act on.",
-      "facts": [["BUILT IN", "Python, standard library only"], ["SHIPS AS", "Homebrew tap, signed APT repository and pip"]],
-      "install": ["brew install netspeedy/tap/zquota"],
-      "tap": "netspeedy/homebrew-tap"
-    },
-    {
       "name": "joflux",
       "repo": "netspeedy/joflux",
       "kicker": "REPOSITORY MIGRATION",
@@ -52,17 +41,6 @@
       "body": "Moves a whole GitHub organisation into Forgejo or Codeberg in five stages, and never deletes the originals.",
       "facts": [["BUILT IN", "Python, standard library only"], ["SHIPS AS", "Homebrew tap"]],
       "install": ["brew install netspeedy/tap/joflux"],
-      "tap": "netspeedy/homebrew-tap"
-    },
-    {
-      "name": "drydock",
-      "repo": "netspeedy/drydock",
-      "kicker": "DOCKER PRUNING",
-      "accent": "#18A8FF",
-      "lang": ["Bash", "gnubash", "#5cbf2e"],
-      "body": "Keeps Docker from filling the disk on macOS build machines, pruning on a schedule that survives sleep.",
-      "facts": [["BUILT IN", "Bash, with launchd"], ["SHIPS AS", "Homebrew tap"]],
-      "install": ["brew install netspeedy/tap/drydock", "brew services start drydock"],
       "tap": "netspeedy/homebrew-tap"
     },
     {
